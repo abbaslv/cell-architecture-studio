@@ -563,6 +563,52 @@
         "screenshot": true,
         "glbExport": true
       }
+    },
+    {
+      "specimenId": "human-eye",
+      "slug": "human-eye",
+      "name": "Human eye",
+      "domain": "animal",
+      "assetId": "asset-human-eye",
+      "kind": "procedural",
+      "uri": "procedural://human-eye",
+      "byteSize": 0,
+      "licenseId": "CC-BY-4.0",
+      "licenseName": "Creative Commons Attribution 4.0 International",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Cell Architecture Studio contributors — schematic cell illustration, CC BY 4.0. Not to scale; not a scientific reconstruction. Specimen: Human eye (Homo sapiens).",
+      "previewPath": "/previews/human-eye.svg",
+      "meshInstances": 87,
+      "structureCount": 11,
+      "mappedStructures": 11,
+      "bounds": {
+        "min": [
+          -1.243,
+          -0.84,
+          -0.78
+        ],
+        "max": [
+          0.91,
+          0.84,
+          0.27
+        ]
+      },
+      "size": [
+        2.153,
+        1.681,
+        1.05
+      ],
+      "canonicalDiameter": 2,
+      "estimatedTriangles": 48492,
+      "specHash": "a75665f9918177fb3655f80dfe4f95a577edf74dc0ec7d20f0c3216a0bb20713",
+      "capabilities": {
+        "mesh": true,
+        "focus": true,
+        "cutaway": true,
+        "structureHighlight": "mesh-mapping",
+        "screenshot": true,
+        "glbExport": true
+      }
     }
   ],
   "previews": [
@@ -637,15 +683,21 @@
       "path": "/previews/human-brain-cutout.svg",
       "bytes": 16868,
       "specHash": "adcfdde45455d9a351603f0477859ec441ee5cab0c113cac4884af1ac6e265a6"
+    },
+    {
+      "specimenId": "human-eye",
+      "path": "/previews/human-eye.svg",
+      "bytes": 34245,
+      "specHash": "a75665f9918177fb3655f80dfe4f95a577edf74dc0ec7d20f0c3216a0bb20713"
     }
   ],
   "totals": {
-    "specimens": 12,
-    "meshInstances": 1041,
-    "estimatedTriangles": 329534,
-    "mappedStructures": 90,
-    "structures": 90,
+    "specimens": 13,
+    "meshInstances": 1128,
+    "estimatedTriangles": 378026,
+    "mappedStructures": 101,
+    "structures": 101,
     "draftAssets": 0,
-    "draftSpecimens": 12
+    "draftSpecimens": 13
   }
 }

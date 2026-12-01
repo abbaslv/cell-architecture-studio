@@ -1,11 +1,11 @@
 {
   "../../node_modules/three/examples/jsm/exporters/GLTFExporter.js": {
-    "file": "assets/GLTFExporter-BYnF42C7.js",
+    "file": "assets/GLTFExporter-D62RzWCt.js",
     "name": "GLTFExporter",
     "src": "../../node_modules/three/examples/jsm/exporters/GLTFExporter.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ViewerPane-CJEvNR03.js",
+      "_ViewerPane-DpC-ST-y.js",
       "index.html"
     ]
   },
@@ -16,17 +16,17 @@
     "isDynamicEntry": true
   },
   "../../node_modules/three/examples/jsm/loaders/GLTFLoader.js": {
-    "file": "assets/GLTFLoader-CmIUyMkr.js",
+    "file": "assets/GLTFLoader-stZ4W94N.js",
     "name": "GLTFLoader",
     "src": "../../node_modules/three/examples/jsm/loaders/GLTFLoader.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ViewerPane-CJEvNR03.js",
+      "_ViewerPane-DpC-ST-y.js",
       "index.html"
     ]
   },
-  "_LabPage-BhFZ2QwK.js": {
-    "file": "assets/LabPage-BhFZ2QwK.js",
+  "_LabPage-C-RDXy9T.js": {
+    "file": "assets/LabPage-C-RDXy9T.js",
     "name": "LabPage",
     "isDynamicEntry": true,
     "imports": [
@@ -36,8 +36,8 @@
       "src/lab/ActionPotentialSimulator.tsx"
     ]
   },
-  "_ViewerPane-CJEvNR03.js": {
-    "file": "assets/ViewerPane-CJEvNR03.js",
+  "_ViewerPane-DpC-ST-y.js": {
+    "file": "assets/ViewerPane-DpC-ST-y.js",
     "name": "ViewerPane",
     "isDynamicEntry": true,
     "imports": [
@@ -50,15 +50,15 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-DfBy09hv.js",
+    "file": "assets/index-DwO_Y-yA.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "dynamicImports": [
-      "_ViewerPane-CJEvNR03.js",
+      "_ViewerPane-DpC-ST-y.js",
       "src/pages/ComparePage.tsx",
       "src/pages/LearnPage.tsx",
-      "_LabPage-BhFZ2QwK.js",
+      "_LabPage-C-RDXy9T.js",
       "src/pages/AboutPage.tsx"
     ],
     "css": [
@@ -66,17 +66,17 @@
     ]
   },
   "src/lab/ActionPotentialSimulator.tsx": {
-    "file": "assets/ActionPotentialSimulator-B5o8wikf.js",
+    "file": "assets/ActionPotentialSimulator-U-UnHj8s.js",
     "name": "ActionPotentialSimulator",
     "src": "src/lab/ActionPotentialSimulator.tsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_LabPage-BhFZ2QwK.js"
+      "_LabPage-C-RDXy9T.js"
     ]
   },
   "src/pages/AboutPage.tsx": {
-    "file": "assets/AboutPage-C8gWd07o.js",
+    "file": "assets/AboutPage-dvDz_njT.js",
     "name": "AboutPage",
     "src": "src/pages/AboutPage.tsx",
     "isDynamicEntry": true,
@@ -85,7 +85,7 @@
     ]
   },
   "src/pages/ComparePage.tsx": {
-    "file": "assets/ComparePage-B90BUAhY.js",
+    "file": "assets/ComparePage-nLLKzdRd.js",
     "name": "ComparePage",
     "src": "src/pages/ComparePage.tsx",
     "isDynamicEntry": true,
@@ -94,7 +94,7 @@
     ]
   },
   "src/pages/LearnPage.tsx": {
-    "file": "assets/LearnPage-C_m2bDVP.js",
+    "file": "assets/LearnPage-CX1U11GL.js",
     "name": "LearnPage",
     "src": "src/pages/LearnPage.tsx",
     "isDynamicEntry": true,
