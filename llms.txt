@@ -1,6 +1,6 @@
 # Cell Architecture Studio
 
-> Local-first, accessible 3D cell biology and neuroanatomy gallery with 13 schematic specimens, 101 structures mapped to schematic geometry, 178 cited draft facts across 44 sources, and 2D membrane and action-potential simulators.
+> Local-first, accessible 3D cell biology and neuroanatomy gallery with 13 schematic specimens, 101 structures mapped to schematic geometry, 178 cited draft facts across 44 sources, and 2D membrane, action-potential, and phagocytosis simulators.
 
 Registry version: 0.1.0. Totals: 13 specimens, mesh-to-structure mapping complete (101/101 schematic parts linked), 178 cited draft facts, 44 sources, 1,128 procedural mesh instances, ~378,026 estimated triangles. Status: draft teaching content (13/13 biology reviews in draft; not medical advice). Content license: CC BY 4.0; code license: MIT.
 
@@ -9,7 +9,7 @@ Registry version: 0.1.0. Totals: 13 specimens, mesh-to-structure mapping complet
 - **Explore (`/`)**: Browse all 13 specimens, inspect structures, read cited facts, and control the 3D scene.
 - **Compare (`/compare`)**: Compare any two specimens side by side with two isolated 3D scene graphs, shared structure focus, and a 6-trait table.
 - **Learn (`/learn`)**: Offline flashcards, 4-option quizzes, cited static Ask helper, and local IndexedDB v2 progress with export/delete.
-- **Lab (`/lab`)**: Two 2D HTML5 canvas simulations that run without WebGL — Phospholipid bilayer self-assembly (313 molecules) and Action potential (voltage-gated Na+/K+ channels and myelinated saltatory conduction).
+- **Lab (`/lab`)**: Three 2D HTML5 canvas simulations that run without WebGL — Phospholipid bilayer self-assembly (313 molecules), Action potential (voltage-gated Na+/K+ channels and myelinated saltatory conduction), and Phagocytosis (bacterial attachment, pseudopod engulfment, lysosome fusion, and digestion).
 - **About (`/about`)**: Biology review status, CC BY 4.0 provenance, full source list, accessibility statement, and local privacy controls.
 
 ## Camera & Annotation Controls
